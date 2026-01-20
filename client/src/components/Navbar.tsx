@@ -19,7 +19,6 @@ export function Navbar() {
   const navLinks = [
     { name: "الرئيسية", href: "/" },
     { name: "خدماتي", href: "#services" },
-    { name: "الأعمال", href: "#works" },
     { name: "من أنا", href: "#about" },
     { name: "تواصل معي", href: "#contact" },
   ];

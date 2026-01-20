@@ -12,35 +12,10 @@ import {
   Globe, 
   CheckCircle2, 
   Monitor,
-  Smartphone,
-  ExternalLink
+  Smartphone
 } from "lucide-react";
 
 export default function Home() {
-  const projects = [
-    {
-      title: "متجر إلكتروني متكامل",
-      description: "نظام تجارة إلكترونية متطور مع لوحة تحكم وإدارة مخزون.",
-      category: "برمجة خاصة",
-      icon: <Globe className="w-10 h-10 text-primary" />,
-      delay: 0.1
-    },
-    {
-      title: "موقع شركة استشارية",
-      description: "تصميم عصري باستخدام ووردبريس مع تحسين كامل لمحركات البحث.",
-      category: "ووردبريس",
-      icon: <Monitor className="w-10 h-10 text-primary" />,
-      delay: 0.2
-    },
-    {
-      title: "منيو مطعم فخم",
-      description: "قائمة طعام رقمية تفاعلية مع نظام QR Code متطور.",
-      category: "منيو رقمي",
-      icon: <UtensilsCrossed className="w-10 h-10 text-primary" />,
-      delay: 0.3
-    }
-  ];
-
   return (
     <div className="min-h-screen bg-background selection:bg-primary/30">
       <Navbar />
@@ -142,47 +117,6 @@ export default function Home() {
               icon={UtensilsCrossed}
               delay={0.3}
             />
-          </div>
-        </div>
-      </section>
-
-      {/* Portfolio Section */}
-      <section id="works" className="py-24 bg-background relative overflow-hidden">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-bold mb-4">معرض أعمالي</h2>
-            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              نماذج من المشاريع التي قمت بتنفيذها مؤخراً لعملائي المتميزين.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {projects.map((project, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: project.delay }}
-                className="group p-6 rounded-2xl bg-card border border-white/5 hover:border-primary/50 transition-all hover:-translate-y-2"
-              >
-                <div className="mb-6 rounded-xl bg-primary/10 p-4 w-fit group-hover:bg-primary/20 transition-colors">
-                  {project.icon}
-                </div>
-                <div className="flex items-center gap-2 mb-3">
-                  <span className="text-xs font-bold text-primary px-2 py-1 rounded-full bg-primary/10">
-                    {project.category}
-                  </span>
-                </div>
-                <h3 className="text-xl font-bold mb-3">{project.title}</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-6">
-                  {project.description}
-                </p>
-                <button className="flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all">
-                  عرض المشروع <ExternalLink className="w-4 h-4" />
-                </button>
-              </motion.div>
-            ))}
           </div>
         </div>
       </section>
